@@ -13,7 +13,7 @@ Check that the email associated with the employee gets sent a register email
 ### Expected Behavior
 An email is sent to the email registered with the employee
 ### Actual Behavior
-Employee is sent an email link. Link crashes on heroku.
+Employee is sent an email link. 
 
 ## **Test case 3: addemployee-sameEntry**
 ### Description
@@ -29,7 +29,7 @@ Add only an email to the list in the name column.
 ### Expected Behavior
 Flag with an error message.
 ### Actual Behavior
-Allowed to add to the list of employees to be registered with email as the name, and no associated email..
+Page reloads and nothing happens.
 
 ## **Test case 5: addemployee-anotherEmail**
 ### Description
@@ -37,7 +37,7 @@ Add multiple emails.
 ### Expected Behavior
 Add the employee and their emails.
 ### Actual Behavior
-Employee again with another email
+Added employee again with another email
 
 ## **Test case 6: addemployee-numbers**
 ### Description
@@ -45,8 +45,7 @@ Add numbers to the list of employees.
 ### Expected Behavior
 Flag as an error, for either name (was a number), or email (was only a number).
 ### Actual Behavior
-Not added to list. Not error shown.
-
+Not added to list. No error shown.
 
 
 # business/dashboard
