@@ -12,22 +12,19 @@ The main branch is:
 
 ## Workflow Steps
 When developing this is the workflow you'll be using:
-
-1. `git checkout master` to checkout master branch.
-2. `git pull origin` to ensure your local repo is up to date with Github.
-3. `git checkout -b branch-name` will create a new branch off of develop with the name "branch-name"
-4. Write some code and commit it.
-5. `git push -u origin branch-name` will push your local branch to Github.
-6. [Create a pull request](https://help.github.com/articles/creating-a-pull-request/).
-7. Your team lead will comment on your pull request.
-8. If there is anything you need to change then make those changes locally and commit them (otherwise skip to step 11).
-9. `git push origin branch-name` will push your local changes to Github (we leave out `-u` since your local branch already exists on Github).
-10. Repeat steps 7-9 until your team lead says your work is ready to merge.
-11. `git fetch` and then `git merge origin/develop` will bring your branch up-to-date with any changes made on the develop branch since you started.
-12. Fix any merge errors
-13. `git push origin branch-name` to push you local changes to Github
-14. Click the "Merge Pull Request" button to push your code into the develop branch
-
+Assuming you are on the master branch
+1. 'git pull' or 'git pull origin/master' to ensure local repo is updated with Github 
+2. 'git checkout -b user_branch' to work on local changes 
+3. 'git commit -am "User changes" - commit local changes before switching to master
+4.  'git checkout master' to checkout master branch
+5.  repeat step 1 
+6.  git merge user_branch 
+7.  Fix any merge conflicts 
+8.  'git push' or 'git push origins/master' to update Github with local changes 
+steps to update local branch from master
+9.  'git checkout user_branch' switch to local branch
+10. 'git merge master' merge updated master to local files
+repeat step 4-8 to push to github
 
 ## Commits
 Each commit should reflect a small, isolated change. Avoid having one commit cover an entire feature. For example, if the feature you're working on is user registration you might have the following commits:
