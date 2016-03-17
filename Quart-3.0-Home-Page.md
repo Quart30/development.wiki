@@ -2,4 +2,17 @@
 ***
 This wiki documents Quart 3.0's overall workflow and other details about Herald.
 ***
-![Organizational Chart](http://i.imgur.com/ZUlusyd.png)
+Quart 3.0 Team Members:
+* Randy Tran
+* Ying "Adam" Pan
+* Cindy Ly
+* David Liberman
+* Chen Liao
+* Anthony Wong
+* Kyle Enfield
+* Matthew Shaw
+* Micah Rothenbuhler
+* Sachi Pitkin
+* Brian Lam
+* Sarmed Chaudhry
+* Sean Mahbod 
