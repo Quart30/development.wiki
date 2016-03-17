@@ -1,4 +1,13 @@
 #---- Selenium Tests -----
+# How to Run:
+Download the firefox selenium IDE plugin from: 
+https://addons.mozilla.org/en-US/firefox/addon/selenium-ide/
+
+Testsuites and tests are in the /test/selenium-tests folder
+
+To run open Selenium IDE plugin from firefox and click file open test case or open testsuite
+
+# Selenium Testsuite: TestSuite-addemployee
 
 # business/addemployees
 ## **Test Case 1: addemployee-addemployee**
