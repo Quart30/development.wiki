@@ -12,7 +12,7 @@ The main branch is:
 
 ## Workflow Steps
 When developing this is the workflow you'll be using:
-Assuming you are on the master branch
+Assuming you are on the master branch  
 1. 'git pull' or 'git pull origin/master' to ensure local repo is updated with Github 
 2. 'git checkout -b user_branch' to work on local changes 
 3. 'git commit -am "User changes" - commit local changes before switching to master
