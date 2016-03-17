@@ -9,7 +9,7 @@
 * [Future Goals](#future-goals)
 
 
-## Permission Levels for each user account         (1 being highest, 5 being lowest)
+## Permission Levels for each account (1 = highest, 5 = lowest)
 _**1) Our Client (Peter)**_ - Manages who is using this service
 * Has access to: Analytics
 
