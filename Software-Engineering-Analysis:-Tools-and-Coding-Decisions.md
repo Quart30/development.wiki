@@ -9,21 +9,22 @@
 * [Future Goals](#future-goals)
 
 
-## Permission Levels for each user account (1 being highest, 5 being lowest)
-1) Our Client (Peter) - Manages who is using this service
+## Permission Levels for each user account 
+(1 being highest, 5 being lowest)
+1) _**Our Client (Peter)**_ - Manages who is using this service
 * Has access to: Analytics
 
-2) Business Owner/IT (Clean Teeth Co.) - Pays Peter money for this service (default account level when signed up)
+2) _**Business Owner/IT (Clean Teeth Co.)**_ - Pays Peter money for this service (default account level when signed up)
 * Has access to: Payment, Account Settings, Add Employees, Business Settings, Customize Theme, Dashboard, Form Builder, Upload Logo
 * Dashboard should be removed and replaced with something else
 
-3) Receptionist of the business (Betty) - Checks in customers and notifies Doctor
+3) _**Receptionist of the business (Betty)**_ - Checks in customers and notifies Doctor
 * Has access to: Account Settings, Add Employees, Dashboard (queue of patients)
 
-4) Employee of the business (Doctor/Therapist) - Attends to the visitor
+4) _**Employee of the business (Doctor/Therapist)**_ - Attends to the visitor
 * Has access to: Account Settings, Dashboard (queue of patients)
 
-5) Visitor (Customer of the business) - Pays the business for their service
+5) _**Visitor (Customer of the business)**_ - Pays the business for their service
 * Has access to: Check-in Form
 
 
