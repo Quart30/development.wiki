@@ -1,5 +1,5 @@
 # System Diagram
-##Web App
+##Web Application
 ###Business Side Management
 ![Employee Account Management](http://i.imgur.com/HNqYwv5.png)
 ###Client Side Management
