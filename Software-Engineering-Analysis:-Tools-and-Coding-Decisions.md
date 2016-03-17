@@ -15,13 +15,14 @@ _**1) Our Client (Peter)**_ - Manages who is using this service
 
 _**2) Business Owner/IT (Clean Teeth Co.)**_ - Pays Peter money for this service (default account level when signed up)
 * Has access to: Payment, Account Settings, Add Employees, Business Settings, Customize Theme, Dashboard, Form Builder, Upload Logo
-* Dashboard should be removed and replaced with something else
+* Dashboard shows Payment options
 
 _**3) Receptionist of the business (Betty)**_ - Checks in customers and notifies Doctor
-* Has access to: Account Settings, Add Employees, Dashboard (queue of patients)
+* Has access to: Account Settings, Add Employees, Business Settings, Customize Theme, Dashboard, Form Builder, Upload Logo
+* Dashboard shows visitor queue
 
 _**4) Employee of the business (Doctor/Therapist)**_ - Attends to the visitor
-* Has access to: Account Settings, Dashboard (queue of patients)
+* Has access to: Account Settings, Dashboard (visitor queue)
 
 _**5) Visitor (Customer of the business)**_ - Pays the business for their service
 * Has access to: Check-in Form
