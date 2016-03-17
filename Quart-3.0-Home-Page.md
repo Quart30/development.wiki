@@ -10,7 +10,7 @@ Quart 3.0 Team Members:
 * Chen Liao
 * Anthony Wong
 * Kyle Enfield
-* Matthew Shaw
+* Matt Shaw
 * Micah Rothenbuhler
 * Sachi Pitkin
 * Brian Lam
