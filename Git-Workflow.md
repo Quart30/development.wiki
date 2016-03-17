@@ -15,17 +15,17 @@ When developing this is the workflow you'll be using:
 
 [Assuming you are on the master branch]  
 
-1. 'git pull' or 'git pull origin/master' to ensure local repo is updated with Github 
-2. 'git checkout -b user_branch' to work on local changes 
-3. 'git commit -am "User changes" - commit local changes before switching to master
-4.  'git checkout master' to checkout master branch
+1.  `git pull` or `git pull origin/master` to ensure local repo is updated with Github 
+2.  `git checkout -b user_branch` to work on local changes 
+3.  `git commit -am "User changes" ` - commit local changes before switching to master
+4.  `git checkout master` to checkout master branch
 5.  repeat step 1 
 6.  git merge user_branch 
 7.  Fix any merge conflicts 
-8.  'git push' or 'git push origins/master' to update Github with local changes 
+8.  `git push` or `git push origins/master` to update Github with local changes 
 steps to update local branch from master
-9.  'git checkout user_branch' switch to local branch
-10. 'git merge master' merge updated master to local files
+9.  `git checkout user_branch` switch to local branch
+10. `git merge master` merge updated master to local files
 repeat step 4-8 to push to github
 
 ## Commits
