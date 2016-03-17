@@ -1,18 +1,20 @@
 # business/addemployees
 ## **Test case 1**
 ### Description
-Attempt to upload single email.
+Check that employee was sent email when registered
 ### Expected Behavior
-Upload single email.
+Employee is sent a single email to their submitted email.
 ### Actual Behavior
 Worked fine.
+
 ## **Test case 2**
 ### Description
-Attempt to click Dashboard from Employees.
+Navigation from addEmployees page
 ### Expected Behavior
-Go to dashboard.
+Site is able to navigate between all pages from addEmployees Page
 ### Actual Behavior
-Site crashed (first time). Subsequent times, was sent to landing page.
+Site navigates fine through all pages.
+
 ## **Test case 3**
 ### Description
 Attempted to add an Employee already registered.
@@ -20,6 +22,7 @@ Attempted to add an Employee already registered.
 Error message of some sorts; disallow this behavior.
 ### Actual Behavior
 Allowed to add to the list of Employees To Be Registered.
+
 ## **Test case 4**
 ### Description
 Add only an email to the list in the name column.
