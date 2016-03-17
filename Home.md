@@ -1,4 +1,4 @@
-<div><img src="http://i.imgur.com/KjfmQ4f.png?1" height="150" width="150"/></div>
+<div><img src="http://i.imgur.com/eTCLs9c.png?1" height="150" width="150"/></div>
 ***
 This wiki houses our use cases and workflow diagrams. Edit as you see fit.
 ***
