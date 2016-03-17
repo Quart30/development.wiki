@@ -1,77 +1,53 @@
 # business/addemployees
-## **Test case 1**
+## **Test Case 1: addemployee-addemployee**
 ### Description
-Check that employee was sent email when registered
+register a new employee using First name Last name, Email
 ### Expected Behavior
-Employee is sent a single email to their submitted email.
+New employee appears on bottom list of not yet registered employees
 ### Actual Behavior
-Worked fine.
+Employee appears on bottom list
 
-## **Test case 2**
+## **Test Case 2: addemployee-checkmail**
 ### Description
-Navigation from addEmployees page
+Check that the email associated with the employee gets sent a register email
 ### Expected Behavior
-Site is able to navigate between all pages from addEmployees Page
+An email is sent to the email registered with the employee
 ### Actual Behavior
-Site navigates fine through all pages.
+Employee is sent an email link. Link crashes on heroku.
 
-## **Test case 3**
+## **Test case 3: addemployee-sameEntry**
 ### Description
-Attempted to add an Employee already registered.
+Attempt to add an Employee already registered.
 ### Expected Behavior
 Error message of some sorts; disallow this behavior.
 ### Actual Behavior
-Allowed to add to the list of Employees To Be Registered.
+Page reloads, doesn't allow employee to re-register.
 
-## **Test case 4**
+## **Test case 4: addemployee-onlyEmail**
 ### Description
 Add only an email to the list in the name column.
 ### Expected Behavior
 Flag with an error message.
 ### Actual Behavior
 Allowed to add to the list of employees to be registered with email as the name, and no associated email..
-## **Test case 5**
+
+## **Test case 5: addemployee-anotherEmail**
 ### Description
 Add multiple emails.
 ### Expected Behavior
 Add the employee and their emails.
 ### Actual Behavior
-Worked fine.
-## **Test case 6**
-### Description
-Add only an email, with no name.
-### Expected Behavior
-Flag as an error, emails should be grouped with a name.
-### Actual Behavior
-Added to the list, with no name in the field.
-## **Test case 7**
+Employee again with another email
+
+## **Test case 6: addemployee-numbers**
 ### Description
 Add numbers to the list of employees.
 ### Expected Behavior
 Flag as an error, for either name (was a number), or email (was only a number).
 ### Actual Behavior
-Added to the list, with numbers on both fields.
-## **Test case 8**
-### Description
-No ability to delete employees to be registered.
-### Expected Behavior
-None.
-### Actual Behavior
-None.
-## **Test case 9**
-### Description
-No ability to edit.
-### Expected Behavior
-None.
-### Actual Behavior
-None.
-## **Test case 10**
-### Description
-Attempted to click CompanyName from Employees.
-### Expected Behavior
-EIther refresh page, go nowhere, or click to somewhere else.
-### Actual Behavior
-Returned error not found script.
+Not added to list. Not error shown.
+
+
 
 # business/dashboard
 ## **Test case 1**
