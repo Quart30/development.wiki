@@ -1,6 +1,6 @@
 # System Diagram
 ##Web App
-###Employee Account Management
-![Employee Account Management](https://dl.dropboxusercontent.com/s/d0wtkao1zlg1qk3/Employee%20Account%20Management.png)
-###Business Configuration Management
-![Business Configuration Management](https://dl.dropboxusercontent.com/s/dbbvfeamz0mtldi/Business%20Configuration%20Management.png)
+###Business Side Management
+![Employee Account Management](http://i.imgur.com/HNqYwv5.png)
+###Client Side Management
+![Business Configuration Management](http://i.imgur.com/Zh4UuNq.png)
