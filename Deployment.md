@@ -8,43 +8,15 @@ _used for continues integration and deployment of the app to heroku_
 _the pipeline that will deploy to dev and prod environments_
 
 **Setup Commands**
-* ``nvm install 0.10.25`` ``nvm use 0.10.25 `` - used to setup nodejs environment, tells heroku to use this specific version of nodejs
 * ``npm install`` - used to install all required plugins from the package.json
 
-**Testing**
-* ``gulp test`` - used to run karma jasmine test from the 'test' folder
-
 **Deployment**
-_synchronized with guthub develop and master repo, will look for changes then deploy_
-* Develop 
-    - deploys develop branch to [http://robobetty-dev.herokuapp.com](http://robobetty-dev.herokuapp.com)
-    - when setting up to deploy to heroku, make sure you are a collaborator (for robobetty-dev).  Then, add unique heroku api id from heroku. [https://dashboard.heroku.com/account](https://dashboard.heroku.com/account)
+_synchronized with gut hub repo master branch, will look for changes then deploy_
 
 * Master
     - deploys master branch to:
-[http://robobetty.herokuapp.com](http://robobetty.herokuapp.com) 
-[http://ireceptionist.herokuapp.com](http://ireceptionist.herokuapp.com)
-    - when setting up to deploy to heroku, make sure you are a collaborator (for robobetty and ireceptionist).  Then, add unique heroku api id from heroku. [https://dashboard.heroku.com/account](https://dashboard.heroku.com/account)
-
-**Environment Variables**
-* N/A for deployment
-
-### Pipeline for Deployment
-_the pipeline that will deploy to sandbox for deployment team to test_
-
-**Setup Commands**
-* ``nvm install 0.10.25`` ``nvm use 0.10.25 `` - used to setup nodejs environment, tells heroku to use this specific version of nodejs
-* ``npm install`` - used to install all required plugins from the package.json
-
-**Testing**
-* ``gulp test`` - used to run karma jasmine test from the 'test' folder
-* ``gulp build`` - used to build code into minified/ uglified code [WIP]
-
-**Deployment**
-_synchronized with guthub develop and master repo, will look for changes then deploy_
-* Develop 
-    - deploys develop branch to [http://cse112-deployment-sandbox.herokuapp.com](http://cse112-deployment-sandbox.herokuapp.com)
-    - when setting up to deploy to heroku, make sure you are a collaborator (for cse112-deployment-sandbox).  Then, add unique heroku api id from heroku. [https://dashboard.heroku.com/account](https://dashboard.heroku.com/account)
+[http://heraldcheckin.herokuapp.com](http://heraldcheckin.herokuapp.com)
+    - when setting up to deploy to heroku, make sure you are a collaborator (Quart 3.0).  Then, add unique heroku api id from heroku. [https://dashboard.heroku.com/account](https://dashboard.heroku.com/account)
 
 **Environment Variables**
 * N/A for deployment
@@ -79,7 +51,3 @@ _where the application is hosted_
 
 **Mongolab**
 * used to store mongo db
-
-**New Relic**
-* used for monitoring the current application in dev and prod environments
-
