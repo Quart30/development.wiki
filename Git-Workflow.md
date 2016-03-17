@@ -6,10 +6,14 @@ The two main branches are:
 1. `master`: The `head` of this branch is production-ready. If we suddenly had to turn in our assignment this is what we would use. Never commit to this.
 2. `develop`: The main branch we'll be using. When you want to make a new feature, branch off of this. Never commit directly to this. --->
 
-## Workflow Steps
-When developing you'll be using feature branches. This is the workflow you'll be using:
+The main branch is:
 
-1. `git checkout develop` to switch you to the develop branch.
+`master`: The `head` of this branch is production-ready. If we suddenly had to turn in our assignment this is what we would use. Never commit to this. Commit messages are highly detailed and recorded using Slack integration. 
+
+## Workflow Steps
+When developing this is the workflow you'll be using:
+
+1. `git checkout master` to checkout master branch.
 2. `git pull origin` to ensure your local repo is up to date with Github.
 3. `git checkout -b branch-name` will create a new branch off of develop with the name "branch-name"
 4. Write some code and commit it.
