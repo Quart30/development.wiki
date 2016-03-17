@@ -47,8 +47,21 @@ Flag as an error, for either name (was a number), or email (was only a number).
 ### Actual Behavior
 Not added to list. No error shown.
 
+# Basic Navigation
+## Test case 1: navigation
+### Expected Behavior
+Able to navigate freely from all pages
+### Actual Behavior
+Able to navigate freely 
+
+## Test case 2: logout
+### Expected Behavior
+Able to logout all pages
+### Actual Behavior
+Capable of logging out of all pages
 
 # business/dashboard
+
 ## **Test case 1**
 ### Description
 Navigating to the dashboard.
@@ -56,6 +69,7 @@ Navigating to the dashboard.
 Dashboard page is loaded.
 ### Actual Behavior
 [WORKING]
+
 ## **Test case 2**
 ### Description
 Current date and time.
@@ -79,6 +93,7 @@ Navigate to Settings from Dashboard.
 Loads the settings page (default customize tab).
 ### Actual Behavior
 [WORKING]
+
 ## **Test case 5**
 ### Description
 Click on Company Name from Dashboard.
@@ -86,13 +101,6 @@ Click on Company Name from Dashboard.
 Navigates to company config page.
 ### Actual Behavior
 Nothing happens.
-## **Test case 6**
-### Description
-Click on iReceptionist from Dashboard.
-### Expected Behavior
-Return to landing page.
-### Actual Behavior
-Reloads Dashboard page.
 
 # business/formbuilder
 ## **Test case 1**
