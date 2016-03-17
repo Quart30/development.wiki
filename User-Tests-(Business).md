@@ -1,3 +1,5 @@
+#---- Selenium Tests -----
+
 # business/addemployees
 ## **Test Case 1: addemployee-addemployee**
 ### Description
@@ -48,27 +50,27 @@ Flag as an error, for either name (was a number), or email (was only a number).
 Not added to list. No error shown.
 
 # Basic Navigation
-## Test case 1: navigation
+## Test case 1: lvl1-nav, lvl2-nav, lvl3-nav, lvl4-nav, lvl5-nav
 ### Expected Behavior
-Able to navigate freely from all pages
+Able to navigate freely from all pages on all lvls 1-5
 ### Actual Behavior
 Able to navigate freely 
 
-## Test case 2: logout
+## Test case 2: lvl1-logout, lvl2-logout, lvl3-logout, lvl4-logout lvl5-logout
 ### Expected Behavior
-Able to logout all pages
+Able to logout from all pages from lvl 1-5 users
 ### Actual Behavior
-Capable of logging out of all pages
+Fine
 
 # business/dashboard
 
 ## **Test case 1**
 ### Description
-Navigating to the dashboard.
+Lvl 1 user has analytics
 ### Expected Behavior
-Dashboard page is loaded.
+lvl 1 user has analytic
 ### Actual Behavior
-[WORKING]
+not currently
 
 ## **Test case 2**
 ### Description
