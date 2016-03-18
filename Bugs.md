@@ -1,6 +1,10 @@
 #BUGS:
 
-No multi-tenancy
-* If a business owner Adds Employees with the same email, it confuses which employee to add/remove/upgrade
+*No multi-tenancy - all accounts and passwords shared
 
-If you press up or down an account several times a second, it crashes the website.
+*Add Appointments crashes the website when you create a new appointment
+
+*Queue is not global to entire business (currently stored per account)
+
+*If you press up or down an account several times a second, it crashes the website.
+
