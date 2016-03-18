@@ -9,7 +9,7 @@
 * Front-end UI changes will most definitely change depending on your browser
  - If you're designing the UI, test on multiple browsers
 
-* Make sure everyone understands on a high level what the product is, who it is for, and what they're part in the project is
+* Make sure everyone understands on a high level what the product is, who it is for, and what their part in the project is
  - If people aren't on the same page on what the purpose of the app is or what their specific goal is, you'll waste a lot of time explaining it to each member
 
 * Don't try to push changes a few hours before the presentations
