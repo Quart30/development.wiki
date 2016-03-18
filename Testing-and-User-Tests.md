@@ -7,9 +7,11 @@ Testsuites and tests are in the /test/selenium-tests folder
 
 To run open Selenium IDE plugin from firefox and click file open test case or open testsuite
 
-### Selenium Testsuite: TestSuite-addemployee
 
 # business/addemployees
+
+### Selenium Testsuite: TestSuite-addemployee
+
 ## **Test Case 1: addemployee-addemployee**
 ### Description
 register a new employee using First name Last name, Email
