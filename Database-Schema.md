@@ -33,10 +33,8 @@ Note: The `_id` acts as the auth token
 * **date:** `Date`
 * **fname:** `String`
 * **lname:** `String`
-* **dob:** `String` (must be in MM/DD/YYYY format. If user inputs single digit MM or DD, 0 will be added for them)
-* **email:** `String`
+* **phone:** `String` 
 * **state:** `String` see [states](#states) for possible values
-* **confirmationCode:** `String`
 
 
 #### states
