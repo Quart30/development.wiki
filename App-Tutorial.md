@@ -54,7 +54,7 @@ The Account Settings allows you to change info for the user’s account.  This i
 ![Form](http://i.imgur.com/VW8oThg.jpg)
 There are three additional tabs within the Company Settings tab including Edit Form, Customizer Theme and Company Settings.  The Company Settings subtab allows the user to change the name of the company and its phone number.  The Customize Theme subtab allows the user to change the logo of the company, along with the background that will show up on the check-in page. The Edit Form subtab allows the user to use the built-in form builder to add different types of buttons and widgets for the check-in form.
 
-#3 Check-In Page
+## Check-In Page
 #### Figure 13. Customer Check-In
 ![Customer](http://i.imgur.com/PJB7Com.jpg)
 The Check-In Page allows the customer to enter in their details, such as their name and phone number.  This is automatically cross referenced against the appointment list to see if the customer has an appointment that day.  If they do, it appears on the Dashboard.
