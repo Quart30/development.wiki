@@ -8,3 +8,4 @@
 
 * If you press up or down an account several times a second, it crashes the website.
 
+* Under Account Settings, checking/unchecking "send me a text" and "send me an email" notifications crash the website
