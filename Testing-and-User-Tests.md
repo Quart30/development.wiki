@@ -67,9 +67,9 @@ Able to navigate freely from all pages on all lvls 1-5
 ### Actual Behavior
 Able to navigate freely 
 
-## Test case 2: lvl1-logout, lvl2-logout, lvl3-logout, lvl4-logout lvl5-logout
+## Test case 2: lvl2-logout, lvl3-logout
 ### Expected Behavior
-Able to logout from all pages from lvl 1-5 users
+Able to logout from all pages from lvl 2-3 users
 ### Actual Behavior
 Fine
 # --- End Current Selenium Tests ----
