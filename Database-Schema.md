@@ -9,18 +9,8 @@ Note that every document has a unique field called `_id` used to identify it.
 * **email:** `String`
 * **phone:** `String`
 * **logo:** `String` *(optional)* path to image file
-* **style:** `Style Object`
-
-### Style Object
-* **buttonBgColor:** `String` Hex color code (e.g. "#F0F0F0")
-* **buttonTextColor:** `String` Hex color code (e.g. "#F0F0F0")
-* **containerBgColor:** `String` Hex color code (e.g. "#F0F0F0F0"). Contains alpha value.
-* **containerFontColor:** `String` Hex color code (e.g. "#F0F0F0F0"). Contains alpha value.
-
-## mobileTokens
-* **business:** `ObjectId`
-* **employee:** `ObjectId` Employee who authorized this device
-* **name:** `String` 
+* **walkin:** `Boolean` 
+* **slack:** `String` *(optional)* link to a business's slack channel
 
 Note: The `_id` acts as the auth token
 
@@ -31,7 +21,8 @@ Note: The `_id` acts as the auth token
 * **lname:** `String` *(optional)*
 * **password:** `String`
 * **phone:** `String` Format is 1234567890, does not include dashes.
-* **admin:** `Boolean`
+* **permissionLevel:** `Number`
+* **permissionName:** `String` 
 * **smsNotify:** `Boolean`
 * **emailNotify:** `Boolean`
 * **registerToken:** `String` *(optional)* When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it.
