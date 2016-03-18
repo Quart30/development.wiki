@@ -1,6 +1,6 @@
 #BUGS:
 
-* No multi-tenancy - all accounts and passwords shared
+* No multi-tenancy - each business's employees and accounts share the same database
 
 * Add Appointments crashes the website when you create a new appointment
 
